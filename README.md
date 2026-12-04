@@ -71,5 +71,17 @@ tools/collect_globals/run.sh        # on an upstream tree; see tools/collect_glo
 
 ## License
 
-NetHack is distributed under the [NetHack General Public License](https://nethack.org/common/license.html).
-NLE additions are under [NLE's license](https://github.com/facebookresearch/nle/blob/main/LICENSE).
+This repository is distributed under the NetHack General Public License; see
+[`LICENSE`](LICENSE) (the same text as `src/LICENSE` and `src/dat/license`).
+That covers NetHack 3.6.6, the NLE 0.9.0 layer
+([NLE's license](https://github.com/facebookresearch/nle/blob/main/LICENSE) is
+the same license) and every change made in this fork.
+
+The files here are modified from NLE 0.9.0. The changes are by Jonathan Liu,
+from 2026-05-25 on: the global-state rewrite described above, the per-env
+arena, snapshots and checkpoints, the tuning knobs and the state-mutation API.
+The git history records each change and its date.
+
+Two bundled libraries keep their own licenses: `src/third_party/deboost.context`
+(Boost Software License 1.0) and `src/third_party/pybind11` (BSD 3-Clause).
+Each directory has its `LICENSE` file.
