@@ -83,5 +83,5 @@ arena, snapshots and checkpoints, the tuning knobs and the state-mutation API.
 The git history records each change and its date.
 
 Two bundled libraries keep their own licenses: `src/third_party/deboost.context`
-(Boost Software License 1.0) and `src/third_party/pybind11` (BSD 3-Clause).
+(MIT) and `src/third_party/pybind11` (BSD 3-Clause).
 Each directory has its `LICENSE` file.
